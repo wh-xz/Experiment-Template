@@ -1,0 +1,215 @@
+\documentclass[UTF8,zihao=-4]{ctexart}
+
+\usepackage[a4paper,top=2.54cm,bottom=2.54cm,left=3.17cm,right=3.17cm]{geometry}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{longtable}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\hypersetup{
+  colorlinks=false,
+  hidelinks,
+  pdfauthor={武汉大学},
+  pdftitle={武汉大学课程实验报告模板}
+}
+
+\setmainfont{Times New Roman}
+\setCJKmainfont{SimSun}
+\setCJKsansfont{SimHei}
+\setCJKfamilyfont{hei}{SimHei}
+\newcommand{\hei}{\CJKfamily{hei}}
+
+\newcommand{\schoolname}{武汉大学}
+\newcommand{\reporttitle}{课程实验报告}
+\newcommand{\college}{XXX学院}
+\newcommand{\major}{XXX专业}
+\newcommand{\coursename}{课程名称}
+\newcommand{\experimentname}{实验名称}
+\newcommand{\teacher}{指导教师}
+\newcommand{\studentname}{学生姓名}
+\newcommand{\studentid}{学号}
+\newcommand{\classinfo}{班级}
+\newcommand{\reportdate}{二○二六年五月}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\linespread{1.35}
+
+\titleformat{\section}{\centering\hei\zihao{3}}{\thesection}{1em}{}
+\titleformat{\subsection}{\hei\zihao{4}}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.2\baselineskip}{0.8\baselineskip}
+\titlespacing*{\subsection}{0pt}{0.8\baselineskip}{0.4\baselineskip}
+
+\newcommand{\coverfield}[2]{%
+  \noindent\makebox[5.5em][s]{#1}\hspace{0.5em}：\hspace{0.5em}#2\par
+}
+
+\newcommand{\blankline}{\par\vspace{0.8\baselineskip}}
+
+\begin{document}
+
+\begin{titlepage}
+  \centering
+  \vspace*{1.2cm}
+  {\hei\zihao{1} \schoolname\par}
+  \vspace{0.8cm}
+  {\hei\zihao{2} \reporttitle\par}
+  \vspace{2.0cm}
+  {\hei\zihao{1} \experimentname\par}
+  \vspace{2.6cm}
+  \begin{minipage}{0.72\textwidth}
+    \zihao{3}
+    \coverfield{学 院}{\college}
+    \vspace{0.45cm}
+    \coverfield{专 业}{\major}
+    \vspace{0.45cm}
+    \coverfield{班 级}{\classinfo}
+    \vspace{0.45cm}
+    \coverfield{课 程 名 称}{\coursename}
+    \vspace{0.45cm}
+    \coverfield{实 验 名 称}{\experimentname}
+    \vspace{0.45cm}
+    \coverfield{指 导 教 师}{\teacher}
+    \vspace{0.45cm}
+    \coverfield{学 生 姓 名}{\studentname}
+    \vspace{0.45cm}
+    \coverfield{学 生 学 号}{\studentid}
+  \end{minipage}
+  \vfill
+  {\zihao{3} \reportdate\par}
+\end{titlepage}
+
+\thispagestyle{empty}
+\begin{center}
+  {\hei\zihao{2} 郑 重 声 明}
+\end{center}
+\vspace{1.0cm}
+
+本人提交的实验报告，是在指导教师的指导下独立完成的课程实验成果。报告中所使用的数据、程序、图片和资料真实可靠。除文中已经注明引用的内容外，本报告不包含他人已经发表或撰写过的成果。对本报告有贡献的个人和集体，均已在文中以明确方式标明。
+
+\vspace{2.5cm}
+\noindent 学生签名：\hspace{5cm} 日期：
+
+\clearpage
+
+\pagenumbering{Roman}
+\section*{摘要}
+\addcontentsline{toc}{section}{摘要}
+
+请在此处概括实验目的、主要方法、实验结果和结论。摘要应简明完整，突出实验的核心工作和主要发现。
+
+\blankline
+\noindent{\hei 关键词：}关键词1；关键词2；关键词3
+
+\clearpage
+
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+
+\section{实验目的}
+
+请说明本次实验希望理解、验证或实现的目标，可按条目列出。
+
+\begin{enumerate}[label=\arabic*.,leftmargin=3em]
+  \item 掌握相关理论、工具或实验方法。
+  \item 完成实验任务并记录实验过程。
+  \item 分析实验结果，总结问题与改进方向。
+\end{enumerate}
+
+\section{实验环境}
+
+请列出实验所需的软件、硬件、数据集、开发环境和版本信息。
+
+\begin{longtable}{|p{0.25\textwidth}|p{0.65\textwidth}|}
+\hline
+{\hei 项目} & {\hei 配置或说明} \\
+\hline
+硬件环境 & 例如：计算机型号、处理器、内存、实验设备等。 \\
+\hline
+软件环境 & 例如：操作系统、编程语言、依赖库、开发工具等。 \\
+\hline
+数据或材料 & 例如：实验数据、样本、输入文件、参考资料等。 \\
+\hline
+\end{longtable}
+
+\section{实验原理}
+
+请简要阐述本次实验涉及的基本概念、关键算法、公式推导、系统结构或技术路线。必要时可插入公式、图表或流程说明。
+
+\section{实验内容与步骤}
+
+请按实验任务顺序描述具体操作过程。建议每个步骤包含输入、处理方法、关键命令或核心代码说明。
+
+\subsection{实验任务一}
+
+请描述任务目标、操作步骤和关键记录。
+
+\subsection{实验任务二}
+
+请描述任务目标、操作步骤和关键记录。
+
+\section{实验结果与分析}
+
+请展示实验输出、测试结果、运行截图、表格或图像，并对结果进行解释。说明结果是否符合预期，若不符合，请分析可能原因。
+
+\begin{longtable}{|p{0.3\textwidth}|p{0.55\textwidth}|}
+\hline
+{\hei 结果项} & {\hei 分析说明} \\
+\hline
+实验结果一 & 请填写结果数据、现象或截图说明。 \\
+\hline
+实验结果二 & 请填写结果数据、现象或截图说明。 \\
+\hline
+\end{longtable}
+
+\section{问题与解决方案}
+
+请记录实验过程中遇到的问题、排查过程和解决方法。若实验顺利完成，也可说明关键注意事项。
+
+\begin{longtable}{|p{0.25\textwidth}|p{0.32\textwidth}|p{0.32\textwidth}|}
+\hline
+{\hei 问题描述} & {\hei 原因分析} & {\hei 解决方案} \\
+\hline
+请填写问题一 & 请填写原因分析 & 请填写解决方法 \\
+\hline
+请填写问题二 & 请填写原因分析 & 请填写解决方法 \\
+\hline
+\end{longtable}
+
+\section{总结与体会}
+
+请总结本次实验的完成情况、主要收获、存在不足和后续改进方向。内容应结合具体实验过程，避免空泛表述。
+
+\section{参考文献}
+
+\begin{enumerate}[label={[\arabic*]},leftmargin=3em]
+  \item 作者. 文献题名. 出版信息或网址, 年份.
+\end{enumerate}
+
+\clearpage
+
+\section*{教师评语}
+\addcontentsline{toc}{section}{教师评语}
+
+\renewcommand{\arraystretch}{1.8}
+\begin{longtable}{|p{0.96\textwidth}|}
+\hline
+{\hei 指导教师评语：} \\[4cm]
+\hline
+成\hspace{1em}绩： \\[0.8cm]
+指导教师签名： \\[0.8cm]
+批阅日期： \\
+\hline
+\end{longtable}
+
+\end{document}
