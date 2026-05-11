@@ -1,0 +1,175 @@
+\documentclass[UTF8,zihao=-4]{ctexart}
+
+\usepackage[a4paper,top=2.54cm,bottom=2.54cm,left=3.17cm,right=3.17cm]{geometry}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{longtable}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\hypersetup{
+  colorlinks=false,
+  hidelinks,
+  pdfauthor={武汉大学计算机学院},
+  pdftitle={人工智能高级项目实践实验报告模板}
+}
+
+\setmainfont{Times New Roman}
+\setCJKmainfont{SimSun}
+\setCJKsansfont{SimHei}
+\setCJKfamilyfont{hei}{SimHei}
+\newcommand{\hei}{\CJKfamily{hei}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\linespread{1.35}
+
+\titleformat{\section}{\centering\hei\zihao{3}}{\thesection}{1em}{}
+\titleformat{\subsection}{\hei\zihao{4}}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.2\baselineskip}{0.8\baselineskip}
+\titlespacing*{\subsection}{0pt}{0.8\baselineskip}{0.4\baselineskip}
+
+\newcommand{\coverfield}[2]{%
+  \noindent\makebox[5.5em][s]{#1}\hspace{0.5em}：\hspace{0.5em}#2\par
+}
+
+\begin{document}
+
+\begin{titlepage}
+  \centering
+  \vspace*{1.5cm}
+  {\hei\zihao{2} 武汉大学计算机学院\par}
+  \vspace{0.8cm}
+  {\hei\zihao{2} 本科生实验报告\par}
+  \vspace{2.4cm}
+  {\hei\zihao{1} 人工智能高级项目实践\par}
+  \vspace{3.0cm}
+  \begin{minipage}{0.68\textwidth}
+    \zihao{3}
+    \coverfield{专 业 名 称}{XXX XXX}
+    \vspace{0.5cm}
+    \coverfield{课 程 名 称}{人工智能高级项目实践}
+    \vspace{0.5cm}
+    \coverfield{指 导 教 师}{XX}
+    \vspace{0.5cm}
+    \coverfield{学 生 姓 名}{XXX（20XXXXXXXXX）}
+    \vspace{0.5cm}
+    \coverfield{学 生 学 号}{XXX（20XXXXXXXXX）}
+  \end{minipage}
+  \vfill
+  {\zihao{3} 二○二六年四月\par}
+\end{titlepage}
+
+\thispagestyle{empty}
+\begin{center}
+  {\hei\zihao{2} 郑 重 声 明}
+\end{center}
+\vspace{1.0cm}
+
+本团队呈交的实验报告，是在指导老师的指导下，独立进行实验工作所取得的成果，所有数据、图片资料真实可靠。尽我所知，除文中已经注明引用的内容外，本实验报告不包含他人享有著作权的内容。对本实验报告做出贡献的其他个人和集体，均已在文中以明确的方式标明。本实验报告的知识产权归属于培养单位。
+
+\vspace{2.5cm}
+\noindent 学生签名：\hspace{5cm} 日期：
+
+\clearpage
+
+\pagenumbering{Roman}
+\section*{摘要}
+\addcontentsline{toc}{section}{摘要}
+
+XXXX实验的实验目的是XXXX。
+
+实验内容主要包括：
+
+实验结论为XXXX
+
+\noindent{\hei 关键词：}关键词1；关键词2；关键词3
+
+\clearpage
+
+\section*{目\quad 录}
+\addcontentsline{toc}{section}{目录}
+
+\noindent{\hei 1\quad 实验目的和意义}\dotfill 1
+
+\noindent 1.1\quad 实验目的\dotfill 1
+
+\noindent 1.2\quad 实验意义\dotfill 1
+
+\vspace{0.4cm}
+\noindent (各章的名称黑体4号，其余宋体小4)
+
+\vspace{0.4cm}
+\noindent{\hei \ldots\ldots}
+
+\noindent{\hei \ldots\ldots}
+
+\noindent{\hei \ldots\ldots}
+
+\noindent{\hei \ldots\ldots}
+
+\noindent{\hei \ldots\ldots}
+
+\noindent{\hei \ldots\ldots}
+
+\noindent{\hei 结论}\dotfill 57
+
+\clearpage
+
+\pagenumbering{arabic}
+\section{实验目的和意义}
+
+\begin{enumerate}[label=\arabic*.,leftmargin=3em]
+  \item {\hei 实验目的}
+  \item {\hei 实验意义}
+\end{enumerate}
+
+\section{实验总结}
+
+\subsection{系统基础环境与底层通信架构学习总结}
+
+(在此部分，请结合前 3 个实训项目，简述 Go2 的硬件物理组成，以及你是如何搭建开发环境的。重点用自己的语言阐述你对 DDS 消息中间件工作原理（发布/订阅、RPC 请求）的理解，以及它在机器狗内部网络中的作用。)
+
+\subsection{四足机器人双层运动控制机理总结}
+
+(在此部分，请对比总结底层运动控制（项目4）与高层运动控制（项目5）。说明通过 rt/lowcmd 操控单一关节与通过 SportClient 发送宏观动作指令（如站立、跳舞）在原理和代码调用上的本质区别。并记录你在此过程中对“状态机（如 Damp、BalanceStand）”与“主运控冲突”概念的理解。)
+
+\subsection{空间感知、建图与 ROS2 自主导航总结}
+
+(在此部分，总结你是如何提取并可视化雷达点云数据的。重点叙述利用 ROS2 与 slam\_toolbox 构建地图的过程，以及 Navigation2 框架中 AMCL 定位模块与路点导航任务的代码实现逻辑。)
+
+\subsection{机器视觉与软硬件系统融合实践总结}
+
+(在此部分，总结获取视频流的方法，以及如何通过手势关键点的空间距离关系来识别手指动作的。)
+
+\subsection{实训项目难点回顾与个人学习反思}
+
+(在此部分，请不要写抽象的套话。请具体记录在以上所有项目的操作过程中，你遇到过的最棘手的 1-2 个技术 Bug（如网络通信失败、代码死锁、导航不收敛等）。详细描述故障现象、你是如何进行排查定位的，以及最终的解决办法。最后，对本课程的学习收获进行总体回顾。)
+
+\vspace{0.8cm}
+
+\renewcommand{\arraystretch}{1.8}
+\begin{longtable}{|p{0.96\textwidth}|}
+\hline
+{\hei 【遇到的问题及解决方案】：} \\[3.5cm]
+\hline
+{\hei 【总结】：} \\[3.5cm]
+\hline
+\centering{\hei 指导老师评语及成绩}\tabularnewline
+\hline
+{\hei 【评语】：} \\[3.0cm]
+成\hspace{1em}绩： \\[0.8cm]
+指导老师签名： \\[0.8cm]
+批阅日期：2026.5.31 \\
+\hline
+\end{longtable}
+
+\end{document}
